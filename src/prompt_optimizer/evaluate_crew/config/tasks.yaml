@@ -1,0 +1,7 @@
+evaluate_task:
+  description: >
+    Bạn được cung cấp prompt sau: {prompt}.
+    Hãy đánh giá prompt này và cung cấp lại các lý do chính dẫn đến thất bại.
+  expected_output: >
+    Một phần giải thích về các lý do thất bại chính.
+  agent: evaluator

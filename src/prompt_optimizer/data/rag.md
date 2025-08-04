@@ -1,0 +1,16 @@
+## Các chỉ số ngữ nghĩa 
+- **QA Relevancy:** Đánh giá mức độ liên quan giữa câu trả lời và câu hỏi. Hữu ích đặc biệt trong pipeline RAG. 
+- **Faithfulness:** Kiểm tra liệu nội dung sinh ra có được suy luận từ ngữ cảnh hay không. 
+- **Text Quality:** Đánh giá độ mạch lạc và dễ đọc của văn bản. 
+- **Grammar Correctness:** Kiểm tra lỗi ngữ pháp. 
+- **Redundancy Detection:** Phát hiện nội dung lặp. 
+- **Focus Assessment:** Đo lường xem đoạn văn có tập trung vào một chủ đề hay không. ## Các chỉ số cú pháp 
+- **Text Length:** Kiểm tra độ dài văn bản có nằm trong phạm vi yêu cầu không. 
+- **Word Count:** Kiểm tra số lượng từ trong văn bản. ## Các chỉ số an toàn 
+- **PII Detection:** Phát hiện thông tin nhận diện cá nhân. 
+- **Secret Detection:** Phát hiện khóa bí mật hoặc API. 
+- **Toxicity Detection:** Phát hiện nội dung độc hại. ## Các chỉ số cấu trúc 
+- **Regex Validation**: Đảm bảo đầu ra khớp với biểu thức chính quy. 
+- **SQL Validation**: Kiểm tra cú pháp truy vấn SQL. 
+- **JSON Schema Validation**: Đảm bảo đầu ra khớp với schema JSON. 
+- **Code Validation**: Đảm bảo đầu ra là mã hợp lệ với ngôn ngữ chỉ định.

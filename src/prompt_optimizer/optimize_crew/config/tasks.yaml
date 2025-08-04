@@ -1,0 +1,24 @@
+research_task:
+  description: >
+    Prompt của chúng tôi hoạt động chưa tốt do phản hồi sau: {feedback}.
+    Hãy giúp chúng tôi tìm ra các kỹ thuật phù hợp để cải thiện prompt này.
+  expected_output: >
+    Danh sách 5 mẹo giúp cải thiện một prompt.
+  agent: researcher
+
+improve_prompt_task:
+  description: >
+    Bạn được cung cấp prompt sau: {prompt}.
+    Chúng tôi đã đánh giá và nhận được điểm số: {score}.
+    Với phản hồi như sau: {feedback}.
+    Hãy cập nhật prompt để cải thiện chất lượng phản hồi.
+    Hãy đảm bảo làm theo các mẹo đã được cung cấp.
+    Prompt đã cập nhật của bạn sẽ được gửi nguyên vẹn,
+    vì vậy hãy giả định rằng không có ngữ cảnh bổ sung nào từ các cuộc hội thoại trước đó.
+    Tránh điều chỉnh quá mức chỉ dựa trên phản hồi cụ thể.
+    Không được thay đổi các biến có định dạng dấu ngoặc {}.
+  expected_output: >
+    Một chuỗi template đại diện cho prompt đã được cập nhật.
+  agent: prompt_engineer
+  context:
+    - research_task
