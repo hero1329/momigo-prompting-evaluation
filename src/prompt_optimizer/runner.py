@@ -14,8 +14,8 @@ console = Console()
 MAX_EVALUATION_EXAMPLES: Optional[int] = None  #
 
 current_dir = os.path.dirname(__file__)
-file_path = os.path.join(current_dir, "data", "WELLCOME_PRENATAL.json")
-prompt_path = os.path.join(current_dir, "data", "WELLCOME_PRENATAL.md")
+file_path = os.path.join(current_dir, "data", "input", "WELLCOME_PRENATAL.json")
+prompt_path = os.path.join(current_dir, "data", "input", "WELLCOME_PRENATAL.md")
 
 with open(file_path, "r", encoding="utf-8") as f:
     evaluation_items = json.load(f)

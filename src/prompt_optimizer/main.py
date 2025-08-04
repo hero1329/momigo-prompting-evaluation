@@ -12,8 +12,9 @@ import os
 
 # Định vị đường dẫn tuyệt đối đến file Markdown
 current_dir = os.path.dirname(__file__)
-data_folder = os.path.join(current_dir, "data")
-prompt_path = os.path.join(data_folder, "input", "WELLCOME_PRENATAL.md")
+prompt_path = os.path.join(current_dir, "data", "input", "WELLCOME_PRENATAL.md")
+output_path = os.path.join(current_dir, "data", "output", "optimized_prompt.md")
+os.makedirs(os.path.dirname(output_path), exist_ok=True)  # 🔸 Tạo thư mục nếu chưa tồn tại
 
 # Đọc nội dung file Markdown
 with open(prompt_path, "r", encoding="utf-8") as f:
@@ -82,7 +83,6 @@ class PromptOptimizationFlow(Flow[PromptOptimizationFlowState]):
         print(f"Final prompt (Score: {self.state.score:.2f}):")
         print(self.state.prompt)
         # Lưu prompt đã tối ưu vào file
-        output_path = os.path.join(data_folder, "output", "optimized_prompt.md")
         with open(output_path, "w", encoding="utf-8") as file:
             file.write(f"Score: {self.state.score:.2f}\n")
             file.write(f"Prompt:\n{self.state.prompt}")

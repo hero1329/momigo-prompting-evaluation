@@ -1,23 +1,34 @@
 # Prompt Optimizer Crew
 
-Welcome to the PromptOptimizer Crew project, powered by [crewAI](https://crewai.com). This template is designed to help you set up a multi-agent AI system with ease, leveraging the powerful and flexible framework provided by crewAI. Our goal is to enable your agents to collaborate effectively on complex tasks, maximizing their collective intelligence and capabilities.
+Welcome to the **Prompt Optimizer Crew** project, powered by [crewAI](https://crewai.com). This template helps you set up a multi-agent AI system with ease, leveraging the powerful and flexible framework provided by crewAI. Our goal is to enable your agents to collaborate effectively on complex tasks, maximizing their collective intelligence and capabilities.
 
 ## Installation
 
-Ensure you have Python >=3.10 <3.13 installed on your system. This project uses [UV](https://docs.astral.sh/uv/) for dependency management and package handling, offering a seamless setup and execution experience.
+Make sure you have **Python >= 3.10 and < 3.13** installed ([download here](https://www.python.org/downloads/release/python-31011/)).  
+This project uses [UV](https://docs.astral.sh/uv/) for dependency management.
 
-First, if you haven't already, install uv:
+### 1. if you haven't already, install `uv`
 
 ```bash
+python -m venv .venv
 pip install uv
 ```
 
-Next, navigate to your project directory and install the dependencies:
+### 2. Next, navigate to your project directory and install the dependencies
 
 ```bash
-uv pip install pyproject.toml
+uv pip install -r pyproject.toml
 ```
 
-Then, you can run the following commands:
+### 3. Create file `.env`
 
-- `uv run kickoff` - Attempts to optimize the prompt used for RAG by running multiple iterations
+```env
+OPENAI_API_KEY=sk-*****
+```
+
+### 4. Run project
+
+```bash
+uv run kickoff
+```
+Attempts to optimize the prompt used for RAG by running multiple iterations
